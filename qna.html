@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q & A</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+        <style>
+        .poppins-font {
+        font-family: "Poppins", sans-serif;
+        }
+    </style>
+</head>
+<body class="poppins-font">
+    <header class="w-11/12 mx-auto">
+                <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar-start">
+            <a href="index.html" class=" flex gap-3"><img class="w-10" src="./assets/logo.png" alt=""><h2 class="font-light text-4xl">Dev<span class="font-bold">Board</span></h2></a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+        </div>
+        <div class="navbar-end">
+            <a href="index.html" class="btn bg-blue-700 text-white">Back to Desk</a>
+        </div>
+        </div>
+    </header>
+    <main class="w-11/12 mx-auto my-5">
+        <div class="collapse bg-base-100 border border-base-300">
+        <input type="radio" name="my-accordion-1" checked="checked" />
+        <div class="collapse-title font-semibold">Question-1: What are the different ways to select an element in the DOM?</div>
+        <div class="collapse-content text-sm">There are multiple ways to select elements in DOM or document object mode such as queryselector, queryselectorall, getelementbytagname, getelement by classname, and the most used getelementbyid.</div>
+        </div>
+        <div class="collapse bg-base-100 border border-base-300">
+        <input type="radio" name="my-accordion-1" />
+        <div class="collapse-title font-semibold">Question-2: What is the difference between innerHTML, innerText, and textContent ?</div>
+        <div class="collapse-content text-sm">Inner HTML get used when multiple element of html needs to be added or removed. Inner Text is kind of like a child of innerhtml because it's specifically pick only one element's text. Inner content is a new term for me, which means getting full raw content.</div>
+        </div>
+        <div class="collapse bg-base-100 border border-base-300">
+        <input type="radio" name="my-accordion-1" />
+        <div class="collapse-title font-semibold">Question-3: What is event delegation in the DOM?</div>
+        <div class="collapse-content text-sm">Event delegation means adding an event to an element interactivity and based on that different function get performs hierarchically </div>
+        </div>
+        <div class="collapse bg-base-100 border border-base-300">
+        <input type="radio" name="my-accordion-1" />
+        <div class="collapse-title font-semibold">Question-4: What is event bubbling in the DOM?</div>
+        <div class="collapse-content text-sm">Event bubbling is deep concept I am not clear about it fully. But so far I learned, a document is a tree and it's function as hierarchically when something get clicked parents of it get involved like bubble</div>
+        </div>
+        <div class="collapse bg-base-100 border border-base-300">
+        <input type="radio" name="my-accordion-1" />
+        <div class="collapse-title font-semibold">Question-5: How do you create, add, and remove elements using JavaScript?</div>
+        <div class="collapse-content text-sm">Well, it's very simple. First of all I create a const variable and call the element that I want to manipulate if it's text just innerText or value. Then at the second step I just call the variable name use .createElement and mention what do I want to create. at final step using just using appendChild and manipulate</div>
+        </div>
+    </main>
+</body>
+</html>
